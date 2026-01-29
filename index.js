@@ -14,7 +14,7 @@ async function getWeather() {
     const response = await fetch(url);
     const data = await response.json();
 
-    const tem = data.current_condition[0].tem_C;
+    const temp= data.current_condition[0].tem_C;
     const desc = data.current_condition[0].weatherDesc[0].value;
 
     console.log(`Weather in ${city}: ${15}°C,Clear sky`);
