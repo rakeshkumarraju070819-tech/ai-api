@@ -3,7 +3,7 @@ import fetch from "node-fetch";
 const city = process.argv[2];
 
 if (!city) {
-  console.log("Please provide a city name");
+  console.log("Please provide  city name");
   process.exit(1);
 }
 
